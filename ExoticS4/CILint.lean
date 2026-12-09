@@ -2345,6 +2345,7 @@ import ExoticS4.Paper.SewingWidthSupport
 import ExoticS4.Paper.SewingWidthTuple
 import ExoticS4.Paper.SewingWidthValuation
 import ExoticS4.Paper.SignedCocenterSaddles
+import ExoticS4.Paper.SkeinWidth.DimensionCount
 import ExoticS4.Paper.SkeinWidth.Rematching
 import ExoticS4.Paper.Survival.PairedComparison
 import ExoticS4.Paper.Survival.ProductCap
